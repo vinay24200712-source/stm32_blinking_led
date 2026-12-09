@@ -24,10 +24,10 @@ The STM32 processes the sensor signal.
 If the programmed condition is satisfied, STM32 sets the LED GPIO HIGH.
 Otherwise, it sets the LED GPIO LOW.
 Thus, the LED operates automatically without manual switching.
+
 ```
-
-
 ## Program
+
 ```
 /* USER CODE BEGIN Header */
 /**
@@ -317,7 +317,10 @@ void assert_failed(uint8_t *file, uint32_t line)
   /* USER CODE END 6 */
 }
 #endif /* USE_FULL_ASSERT */
+
 ```
+
+
 ## Result
 
 The digital sensor was successfully interfaced with the STM32 microcontroller. The LED connected to `PA5` turned ON when the sensor input at `PA0` was HIGH and turned OFF when the sensor input was LOW.
